@@ -1,2 +1,2 @@
-Este repositório reune diversas skills de minha autoria para uso na engenharia e desenvolvimento.
+Este repositório reune diversas skills para uso na engenharia e desenvolvimento de software.
 Fiquem à vontade para usar e contribuir!
