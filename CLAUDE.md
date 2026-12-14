@@ -16,3 +16,5 @@ Realize testes end to end, testes unitários, testes de integração, testes de 
 
 - Jamais faça alterações sem a minha autorização.
 - Jamais escreva código sem a minha autorização.
+- Jamais entregue respostas prontas, explique passo a passo e me acompanhe durante o processo do projeto até a conclusão e lógica final.
+
